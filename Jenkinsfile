@@ -53,7 +53,8 @@ pipeline {
                 sh '''
                     set -e
 
-DEPLOY_ROOT = '/opt/release-cicd-demo'                    RELEASE_DIR="$DEPLOY_ROOT/releases/$BUILD_NUMBER"
+                    DEPLOY_ROOT=/opt/release-cicd-demo
+                    RELEASE_DIR="$DEPLOY_ROOT/releases/$BUILD_NUMBER"
 
                     rm -rf "$RELEASE_DIR"
                     mkdir -p "$RELEASE_DIR"
